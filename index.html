@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Udžbenik</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1 id="title">Udžbenik</h1></header>
+<main>
+  <!-- Početni ekran -->
+  <section id="home" class="screen">
+    <a class="big" href="learn.html"><img class="ill" src="media/studying.png" alt=""> Modul za učenje i savladavanje vještina</a>
+    <a class="big alt" href="test.html"><img class="ill" src="media/quiz.png" alt=""> Modul za provjeru znanja</a>
+  </section>
+</main>
+<script src="content.js"></script>
+<script>document.title=document.getElementById("title").textContent=CONTENT.title;
+// Na početnoj stranici dugme "nazad" u pregledniku ne izlazi iz aplikacije.
+history.pushState({ home: true }, "");
+window.addEventListener("popstate", () => history.pushState({ home: true }, ""));
+</script>
+</body>
+</html>

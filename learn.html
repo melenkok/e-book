@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Učenje</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Modul za učenje i savladavanje vještina</h1><a class="home-link" href="index.html">← Početna</a></header>
+<main>
+  <!-- Modul za učenje -->
+  <section id="learn" class="screen">
+    <h2>Lekcije</h2>
+    <ul class="lessons">
+      <li><button data-lesson="animation"><span>1</span> Animacija</button></li>
+      <li><button data-lesson="video"><span>2</span> Video</button></li>
+      <li><button data-lesson="ppt"><span>3</span> PowerPoint prezentacija</button></li>
+    </ul>
+
+    <div id="lesson-animation" class="lesson" hidden>
+      <h3>Lekcija 1: Animacija</h3>
+      <div class="stage"><div id="ball"></div><div class="floor"></div></div>
+      <p id="anim-caption">Pritisnite Pokreni.</p>
+      <button id="anim-toggle">Pokreni</button>
+    </div>
+
+    <div id="lesson-video" class="lesson" hidden>
+      <h3>Lekcija 2: Video</h3>
+      <video id="video" controls preload="metadata" src="media/video.mp4"></video>
+      <p id="video-note" hidden>Video nije pronađen. Stavite datoteku <b>video.mp4</b> u mapu <b>media/</b>.</p>
+    </div>
+
+    <div id="lesson-ppt" class="lesson" hidden>
+      <h3>Lekcija 3: PowerPoint prezentacija</h3>
+      <div class="slide" id="slide"></div>
+      <div class="controls">
+        <button id="prev">◀</button><span id="counter"></span><button id="next">▶</button>
+      </div>
+      <p><a href="media/prezentacija.pptx" download>⬇ Preuzmi prezentaciju (.pptx)</a></p>
+    </div>
+  </section>
+</main>
+<script src="content.js"></script>
+<script src="learn.js"></script>
+</body>
+</html>

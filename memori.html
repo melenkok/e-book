@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jesenski Memori</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Jesenski Memori</h1><a class="home-link" href="test.html">← Nazad</a></header>
+<main>
+  <!-- Modul za provjeru znanja -->
+  <section id="test" class="screen">
+    <h2>Jesenski Memori</h2>
+    <p>Pronađite parove: pojam i njegovo značenje.</p>
+    <div class="status">Potezi: <b id="moves">0</b> · Pronađeno: <b id="found">0</b>/<b id="total">0</b> <button id="restart">Nova igra</button></div>
+    <div id="board"></div>
+    <p id="win" hidden>🎉 Bravo! Završili ste u <b id="win-moves"></b> poteza.</p>
+  </section>
+</main>
+<script src="content.js"></script>
+<script src="memori.js"></script>
+</body>
+</html>
