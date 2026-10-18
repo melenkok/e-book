@@ -13,7 +13,6 @@ if (video) video.play().catch(() => {});
 if (id === "prezentacija") {
   const P = CONTENT.presentation;
   let cur = 0;
-  $("#ppt-download").href = P.file;
   function renderSlide() {
     $("#slide").src = P.slides[cur];
     $("#slide").alt = `Slajd ${cur + 1}`;

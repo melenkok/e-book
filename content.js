@@ -3,7 +3,6 @@ const CONTENT = {
   title: "Udžbenik",
   // Prezentacija: slajdovi su slike media/prezentacija/slajd-1.jpg ... slajd-13.jpg
   presentation: {
-    file: "media/prezentacija.ppt",
     slides: Array.from({ length: 13 }, (_, i) => `media/prezentacija/slajd-${i + 1}.jpg`)
   },
   // Parovi memorija: kartica s pojmom + kartica sa slikom.
