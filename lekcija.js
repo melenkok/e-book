@@ -5,6 +5,10 @@ const lesson = document.getElementById("lesson-" + id);
 if (!lesson) location.replace("learn.html");
 else lesson.hidden = false;
 
+// Animacija i video kreću odmah. Ako preglednik to ne dopusti, ostaje dugme ▶.
+const video = lesson && lesson.querySelector("video");
+if (video) video.play().catch(() => {});
+
 // Prezentacija: slajdovi su slike u mapi media/prezentacija/
 if (id === "prezentacija") {
   const P = CONTENT.presentation;
