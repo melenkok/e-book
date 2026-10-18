@@ -18,7 +18,7 @@ export default async (request, context) => {
 
   return new Response("Potrebna je šifra.", {
     status: 401,
-    headers: { "WWW-Authenticate": 'Basic realm="Udžbenik", charset="UTF-8"' },
+    headers: { "WWW-Authenticate": 'Basic realm="Udzbenik", charset="UTF-8"' },
   });
 };
 
