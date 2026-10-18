@@ -20,24 +20,21 @@
 
     <div id="lesson-animation" class="lesson" hidden>
       <h3>Lekcija 1: Animacija</h3>
-      <div class="stage"><div id="ball"></div><div class="floor"></div></div>
-      <p id="anim-caption">Pritisnite Pokreni.</p>
-      <button id="anim-toggle">Pokreni</button>
+      <video controls playsinline preload="none" poster="media/animacija.jpg" src="media/animacija.mp4"></video>
     </div>
 
     <div id="lesson-video" class="lesson" hidden>
       <h3>Lekcija 2: Video</h3>
-      <video id="video" controls preload="metadata" src="media/video.mp4"></video>
-      <p id="video-note" hidden>Video nije pronađen. Stavite datoteku <b>video.mp4</b> u mapu <b>media/</b>.</p>
+      <video controls playsinline preload="none" poster="media/video.jpg" src="media/video.mp4"></video>
     </div>
 
     <div id="lesson-ppt" class="lesson" hidden>
       <h3>Lekcija 3: PowerPoint prezentacija</h3>
-      <div class="slide" id="slide"></div>
+      <img class="slide" id="slide" alt="">
       <div class="controls">
         <button id="prev">◀</button><span id="counter"></span><button id="next">▶</button>
       </div>
-      <p><a href="media/prezentacija.pptx" download>⬇ Preuzmi prezentaciju (.pptx)</a></p>
+      <p><a id="ppt-download" download>⬇ Preuzmi prezentaciju</a></p>
     </div>
   </section>
 </main>

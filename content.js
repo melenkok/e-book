@@ -1,13 +1,11 @@
 // Ovdje promijenite sadržaj udžbenika.
 const CONTENT = {
   title: "Udžbenik",
-  animationCaption: "Loptica pokazuje ponavljanje: vježba, povratna informacija, napredak.",
-  slides: [
-    { title: "Uvod", text: "Dobrodošli u modul za učenje i savladavanje vještina." },
-    { title: "Korak 1: Upoznaj", text: "Pogledaj animaciju i video kako bi razumio/la osnove." },
-    { title: "Korak 2: Vježbaj", text: "Ponavljaj vještinu dok ne postane sigurna." },
-    { title: "Korak 3: Provjeri", text: "Riješi memori u modulu za provjeru znanja." }
-  ],
+  // Prezentacija: slajdovi su slike media/prezentacija/slajd-1.jpg ... slajd-13.jpg
+  presentation: {
+    file: "media/prezentacija.ppt",
+    slides: Array.from({ length: 13 }, (_, i) => `media/prezentacija/slajd-${i + 1}.jpg`)
+  },
   // Parovi memorija: kartica s pojmom + kartica sa slikom.
   // Slike stavite u mapu media/ pod navedenim imenom; dok slike ne postoje, prikazuje se emoji.
   pairs: [
