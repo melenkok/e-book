@@ -9,36 +9,12 @@
 <body>
 <header><h1>Modul za učenje i savladavanje vještina</h1><a class="home-link" href="index.html">← Početna</a></header>
 <main>
-  <!-- Modul za učenje -->
-  <section id="learn" class="screen">
-    <h2>Lekcije</h2>
-    <ul class="lessons">
-      <li><button data-lesson="animation"><span>1</span> Animacija</button></li>
-      <li><button data-lesson="video"><span>2</span> Video</button></li>
-      <li><button data-lesson="ppt"><span>3</span> PowerPoint prezentacija</button></li>
-    </ul>
-
-    <div id="lesson-animation" class="lesson" hidden>
-      <h3>Lekcija 1: Animacija</h3>
-      <video controls playsinline preload="none" poster="media/animacija.jpg" src="media/animacija.mp4"></video>
-    </div>
-
-    <div id="lesson-video" class="lesson" hidden>
-      <h3>Lekcija 2: Video</h3>
-      <video controls playsinline preload="none" poster="media/video.jpg" src="media/video.mp4"></video>
-    </div>
-
-    <div id="lesson-ppt" class="lesson" hidden>
-      <h3>Lekcija 3: PowerPoint prezentacija</h3>
-      <img class="slide" id="slide" alt="">
-      <div class="controls">
-        <button id="prev">◀</button><span id="counter"></span><button id="next">▶</button>
-      </div>
-      <p><a id="ppt-download" download>⬇ Preuzmi prezentaciju</a></p>
-    </div>
+  <!-- Modul za učenje: klik na pregled otvara lekciju -->
+  <section class="previews">
+    <a class="preview" href="lekcija.html?id=animacija"><img src="media/animacija.jpg" alt="Animacija"><span class="play">▶</span></a>
+    <a class="preview" href="lekcija.html?id=video"><img src="media/video.jpg" alt="Video"><span class="play">▶</span></a>
+    <a class="preview" href="lekcija.html?id=prezentacija"><img src="media/prezentacija/slajd-1.jpg" alt="Prezentacija"></a>
   </section>
 </main>
-<script src="content.js"></script>
-<script src="learn.js"></script>
 </body>
 </html>

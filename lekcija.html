@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Modul za učenje i savladavanje vještina</h1><a class="home-link" href="learn.html">← Nazad</a></header>
+<main>
+  <section id="lesson-animacija" class="lesson" hidden>
+    <video controls playsinline preload="metadata" poster="media/animacija.jpg" src="media/animacija.mp4"></video>
+  </section>
+
+  <section id="lesson-video" class="lesson" hidden>
+    <video controls playsinline preload="metadata" poster="media/video.jpg" src="media/video.mp4"></video>
+  </section>
+
+  <section id="lesson-prezentacija" class="lesson" hidden>
+    <img class="slide" id="slide" alt="">
+    <div class="controls">
+      <button id="prev">◀</button><span id="counter"></span><button id="next">▶</button>
+    </div>
+    <p><a id="ppt-download" download>⬇ Preuzmi prezentaciju</a></p>
+  </section>
+</main>
+<script src="content.js"></script>
+<script src="lekcija.js"></script>
+</body>
+</html>
