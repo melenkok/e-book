@@ -11,10 +11,12 @@ button:hover{filter:brightness(1.1)}
 .big.alt{background:#ef9d59;color:#1d2433}
 .lesson{background:var(--card);padding:16px;border-radius:12px}
 .previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.preview{position:relative;display:block;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px #0003;transition:transform .15s}
+.preview{position:relative;display:block;text-decoration:none;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px #0003;transition:transform .15s}
 .preview:hover{transform:scale(1.03)}
 .preview img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.thumb{position:relative;display:block}
 .play{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;background:#000a;color:#fff;font-size:1.4rem;display:grid;place-items:center;padding-left:4px}
+.preview .name{display:block;padding:10px 12px;background:var(--card);color:var(--fg);font-weight:600;text-align:center;text-decoration:none}
 video{width:100%;border-radius:10px;background:#000}
 .slide{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:10px;background:#fff;box-shadow:0 1px 4px #0002}
 button:disabled{opacity:.4;cursor:default;filter:none}
